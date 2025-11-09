@@ -116,7 +116,7 @@ OSAS (Office of Student Affairs and Services) integrates communication, inspecti
 <p align="center">
   <img src="./img/index.png" width="75%"><br/>
   <em>Overview of Home page of OSAS</em><br/><br/>
-  <img src="./img/login.png" width="75%"><br/>
+  <img src="./img/dashboard.png" width="75%"><br/>
   <em>Overview of Dashboard page</em>
 </p>
 
@@ -146,4 +146,5 @@ OSAS (Office of Student Affairs and Services) integrates communication, inspecti
 <p align="center">
 This project is developed for educational and institutional safety enhancement.<br>
 Free to use, modify, and improve under proper attribution.
+
 </p>
